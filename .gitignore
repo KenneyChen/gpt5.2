@@ -1,0 +1,36 @@
+# Rendered video and audio
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.aac
+*.flac
+
+# Rendered frames and previews
+*.png
+*.jpg
+*.jpeg
+*.exr
+render/
+frames/
+check*.jpg
+still*.jpg
+QA*.jpg
+
+# Generated metadata and temporary outputs
+*.list
+*.metadata
+*.tar
+*.tar.gz
+*.onnx
+*.onnx.data
+*.fst
+__pycache__/
+.venv/
+lib/
+vits-melo-tts-zh_en/
+
+# Local runtime files
+.DS_Store
